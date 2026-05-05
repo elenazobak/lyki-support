@@ -16,7 +16,3 @@ If the in-app form isn't working, email me directly: **elenazobak@gmail.com**
 ## Privacy
 
 See the [privacy policy](https://elenazobak.github.io/lyki-privacy/).
-
-## Built by
-
-Elena Zobak. Solo builder.
