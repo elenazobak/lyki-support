@@ -1,11 +1,11 @@
 ---
-title: LYKI — Support
+title: Rilu — Support
 layout: default
 ---
 
-# LYKI — Support
+# Rilu — Support
 
-LYKI is a vibe-reel maker for iPhone. Drop photos, tap once, share.
+Rilu is a reel maker for iPhone. Drop photos, pick a song, share. Beat-synced cuts, no timeline.
 
 ## Need help?
 
